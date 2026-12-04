@@ -31,6 +31,9 @@ export interface ProjectImage {
     src: string;
     alt: string;
     caption?: string;
+    /** Dimensões intrínsecas (px) para reservar espaço e evitar layout shift. */
+    width?: number;
+    height?: number;
 }
 
 export type ProjectRowType = "full" | "pair" | "offset";
