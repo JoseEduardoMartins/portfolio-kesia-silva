@@ -1,10 +1,16 @@
 import type { Project } from "@/types";
+import imageSizes from "@/data/imageSizes";
 
-const img = (slug: string, name: string, alt: string, caption: string) => ({
-    src: `/projetos/${slug}/${name}.webp`,
-    alt,
-    caption,
-});
+const img = (slug: string, name: string, alt: string, caption: string) => {
+    const size = imageSizes[`${slug}/${name}`];
+    return {
+        src: `/projetos/${slug}/${name}.webp`,
+        alt,
+        caption,
+        width: size?.w,
+        height: size?.h,
+    };
+};
 
 /**
  * Projetos de estudo apresentados na seção #trabalho, em ritmo lookbook.

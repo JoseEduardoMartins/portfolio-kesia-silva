@@ -9,6 +9,8 @@ const Figure = ({ image }: { image: ProjectImage }) => (
             <img
                 src={image.src}
                 alt={image.alt}
+                width={image.width}
+                height={image.height}
                 loading="lazy"
                 decoding="async"
                 className="block w-full h-auto transition-transform duration-700 ease-brand group-hover:scale-[1.03] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
